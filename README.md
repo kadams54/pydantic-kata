@@ -8,6 +8,7 @@ This kata is not meant as a puzzle or a test, but instead as a guided tour throu
 
 -   You need to have `poetry` installed (see [installation instructions](https://python-poetry.org/docs/#installation))
 -   You need to have `make` installed ([here's the brew formulae](https://formulae.brew.sh/formula/make) if you're on mac)
+-  You need to have `python` installed with a version of `3.13` or above
 
 ## Structure of this kata
 
