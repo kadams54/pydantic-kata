@@ -8,7 +8,7 @@ This kata is not meant as a puzzle or a test, but instead as a guided tour throu
 
 -   You need to have `poetry` installed (see [installation instructions](https://python-poetry.org/docs/#installation))
 -   You need to have `make` installed ([here's the brew formulae](https://formulae.brew.sh/formula/make) if you're on mac)
--  You need to have `python` installed with a version of `3.13` or above
+-   You need to have `python` installed with a version of `3.13` or above
 
 ## Structure of this kata
 
@@ -19,6 +19,8 @@ The earlier parts are standard Pydantic features expected to be used in day-to-d
 To introduce these different concepts, the kata has a suite of mostly red tests that you're supposed to toggle to green.
 Most of the tests come with a docstring explaining how it can be turned green with some potential gotchas / alternate implementations.
 
+It's recommended to go through the different test files one test case at a time since they will contain helpful comments and display Pydantic features you might not see otherwise.
+
 ### Rules
 
 There are exactly two rules in this kata:
@@ -27,8 +29,6 @@ There are exactly two rules in this kata:
 2. You must use Pydantic features to make the tests go green
 
 ## Running the kata
-
-It's recommended to go through the different test files one test case at a time since they will contain helpful comments and display Pydantic features you might not see otherwise.
 
 Make targets for all parts are provided :
 
