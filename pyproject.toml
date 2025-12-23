@@ -18,9 +18,23 @@ dependencies = [
 [tool.uv]
 package = false
 
+[tool.poe.tasks]
+part_zero  = "pytest -vvx test/part_0"
+part_one   = "pytest -vvx test/part_1"
+part_two   = "pytest -vvx test/part_2"
+part_three = "pytest -vvx test/part_3"
+part_four  = "pytest -vvx test/part_1 test/part_4"
+part_five  = "pytest -vvx test/part_5"
+all_parts  = "pytest -vvx"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "poethepoet>=0.38.0",
+]
 
 [tool.pytest.ini_options]
 markers = "freeze_time"
