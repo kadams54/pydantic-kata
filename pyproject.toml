@@ -35,9 +35,3 @@ build-backend = "hatchling.build"
 dev = [
     "poethepoet>=0.38.0",
 ]
-
-[tool.pytest.ini_options]
-markers = "freeze_time"
-minversion = 7.0
-testpaths = "test"
-pythonpath = "src"
