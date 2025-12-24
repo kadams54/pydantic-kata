@@ -8,6 +8,7 @@ This kata is not meant as a puzzle or a test, but instead as a guided tour throu
 
 - You need to have `uv` installed (see [installation instructions](https://docs.astral.sh/uv/getting-started/installation/) or `brew install uv`).
 - **Optional:** You may install Poe the Poet (the task runner) as a tool, using `uv tool install poethepoet`, which will simplify the commands below from `uv run poe` to `poe`.
+- **Optional:** Enable standard or strict type checking in VS Code: go into Settings (⌘ + ,) and search for "Type Checking Mode".
 
 ## Structure of this kata
 
